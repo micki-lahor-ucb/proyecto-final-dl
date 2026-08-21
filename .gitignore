@@ -12,4 +12,3 @@ outputs/checkpoints/
 .venv/
 venv/
 .env
-*.pdf
